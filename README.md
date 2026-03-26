@@ -1,4 +1,4 @@
-#The Launcher
+The Launcher
 
 Disclaimer:
 
